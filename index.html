@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>8-PyE: La Ilusión de la Precisión</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="casino-container">
+        <header>
+            <h1 class="main-title">La Ilusión de la Precisión</h1>
+            <div class="myth-banner">
+                <span class="myth-label">MITO:</span>
+                <span class="myth-text">“Si algo casi ocurre, significa que estamos cerca de lograrlo.”</span>
+            </div>
+        </header>
+
+        <main>
+            <div class="slot-machine-wrapper">
+                <div class="slot-machine">
+                    <div class="reels-container">
+                        <div class="reel" id="reel1">7</div>
+                        <div class="reel" id="reel2">7</div>
+                        <div class="reel" id="reel3">7</div>
+                    </div>
+                    <div class="controls">
+                        <button id="spin-btn" class="spin-button" onclick="spin()">GIRAR (10 Fichas)</button>
+                    </div>
+                </div>
+
+                <div class="data-sidebar">
+                    <div class="stat-card">
+                        <span class="label">Tus Fichas</span>
+                        <span id="balance" class="value">1000</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="label">Último Premio</span>
+                        <span id="last-win" class="value">0</span>
+                    </div>
+                </div>
+            </div>
+
+            <section class="analysis-section">
+                <div class="pye-educational-box" id="edu-panel">
+                    <h3>🔍 Análisis del Lanzamiento</h3>
+                    <p id="edu-message">Haz girar los rodillos para observar la probabilidad en acción. Recuerda: en el azar, el "casi" no existe.</p>
+                </div>
+
+                <div class="myth-breakdown-box">
+                    <h3>¿Cómo se rompió este mito?</h3>
+                    <p>El mito de "estar cerca" se desmoronó mediante el <strong>Análisis de Eventos Independientes</strong>. Matemáticamente, se demostró que en sistemas de azar (como los RNG), la probabilidad de éxito en el evento <em>n+1</em> es exactamente la misma, sin importar cuán "cerca" estuvo el evento <em>n</em>.</p>
+                    <p class="secondary-text">Psicológicamente, estudios de neurociencia (como los de B.F. Skinner) revelaron que el "casi gano" es una <strong>trampa biológica</strong>: el cerebro libera dopamina ante un fallo cercano como si fuera una victoria, incentivando la persistencia irracional a pesar de que la probabilidad real no ha cambiado en lo absoluto.</p>
+                </div>
+            </section>
+
+            <div class="payout-table">
+                <h3>Tabla de Probabilidades Matemáticas</h3>
+                <div class="payout-grid">
+                    <div class="payout-header">Combinación</div>
+                    <div class="payout-header">Premio</div>
+                    <div class="payout-header">Probabilidad Real</div>
+
+                    <div class="payout-item"><span>🍒 🍒 🍒</span></div>
+                    <div class="payout-item"><span>50</span></div>
+                    <div class="payout-item prob"><span>3.37%</span></div>
+
+                    <div class="payout-item"><span>🍋 🍋 🍋</span></div>
+                    <div class="payout-item"><span>100</span></div>
+                    <div class="payout-item prob"><span>1.56%</span></div>
+
+                    <div class="payout-item"><span>🔔 🔔 🔔</span></div>
+                    <div class="payout-item"><span>250</span></div>
+                    <div class="payout-item prob"><span>0.80%</span></div>
+
+                    <div class="payout-item"><span>⭐ ⭐ ⭐</span></div>
+                    <div class="payout-item"><span>500</span></div>
+                    <div class="payout-item prob"><span>0.33%</span></div>
+
+                    <div class="payout-item gold-text"><span>7 7 7</span></div>
+                    <div class="payout-item gold-text"><span>5000</span></div>
+                    <div class="payout-item gold-text prob"><span>0.0001%</span></div>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>Proyecto 8-PyE | Probabilidad y Estadística Aplicada</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
